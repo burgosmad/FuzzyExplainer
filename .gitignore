@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.venv*/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset (download separately; do not commit)
+data/
+
+# Model weights (large; share via Google Drive / Hugging Face links)
+*.pth
+*.pt
+*.onnx
+*.ckpt
+results/
+
+# Training logs
+*.log
+*_log.txt
+train_pretrained_log.txt
+
+# Temp / dev helper files (not for the public repo)
+_*.py
+_*.cmd
+_*_out.txt
+_abm_cv_text.txt
+
+# OS
+.DS_Store
+Thumbs.db
